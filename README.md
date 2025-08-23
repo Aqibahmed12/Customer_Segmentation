@@ -1,4 +1,4 @@
-# 🛍️ Task-02: Customer Segmentation using K-Means
+# 🛍️ Customer Segmentation using K-Means
 
 ## 👨‍💻 Author
 **Aqib Ahmed**  
@@ -73,3 +73,11 @@ The K-Means algorithm successfully divided customers into **5 meaningful groups*
    ```bash
    git clone https://github.com/Aqibahmed12/PRODIGY_ML_2.git
    cd PRODIGY_ML_2
+2. Install dependencies:
+   ```bash
+   pip install pandas matplotlib seaborn scikit-learn
+3. Run the notebook:
+   ```bash
+   jupyter notebook Task-02_KMeans_Customer_Segmentation.ipynb
+
+   
